@@ -1,0 +1,8 @@
+{
+  "name": "AI Generator Perangkat Ajar SMPN 2 Balen",
+  "description": "Aplikasi generator perangkat ajar Kurikulum Merdeka (Analisis CP, TP, ATP, Prota, Prosem, KKTP, Modul Ajar) untuk guru-guru SMP Negeri 2 Balen, Bojonegoro.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
